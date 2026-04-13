@@ -1,0 +1,2 @@
+# TECNO-CAMON-50-PRO-5G
+asd
